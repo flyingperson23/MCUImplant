@@ -4725,6 +4725,12 @@
 		(uuid "9632f65f-f974-466e-bdf3-cc7b5fce5cf8")
 	)
 	(junction
+		(at 36.83 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9941a0e0-5d8e-4f36-8af1-d5f2d7c1bc8a")
+	)
+	(junction
 		(at 266.7 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5468,6 +5474,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 40.64) (xy 41.91 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fdcb686-609f-4cb2-bac2-68e5d889579b")
+	)
+	(wire
+		(pts
 			(xy 168.91 41.91) (xy 175.26 41.91)
 		)
 		(stroke
@@ -5575,6 +5591,16 @@
 			(type default)
 		)
 		(uuid "7336c5de-5dba-4587-b792-0c69f5cce72b")
+	)
+	(wire
+		(pts
+			(xy 36.83 50.8) (xy 36.83 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74660165-7dc0-4f9c-a616-7267ac46f345")
 	)
 	(wire
 		(pts
@@ -5798,6 +5824,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 50.8) (xy 41.91 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9325ff81-c7d5-47cb-af44-2e0f9998fb87")
+	)
+	(wire
+		(pts
 			(xy 106.68 38.1) (xy 107.95 38.1)
 		)
 		(stroke
@@ -5878,6 +5914,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 50.8) (xy 41.91 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1fe3715-6365-4d0c-a151-48a65b86163a")
+	)
+	(wire
+		(pts
 			(xy 72.39 43.18) (xy 73.66 43.18)
 		)
 		(stroke
@@ -5905,6 +5951,16 @@
 			(type default)
 		)
 		(uuid "a7c0de8e-8568-4a6c-814f-e838726f7ceb")
+	)
+	(wire
+		(pts
+			(xy 31.75 50.8) (xy 36.83 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a88b2e25-8eb1-4212-8080-b9ec5fac6c00")
 	)
 	(wire
 		(pts
@@ -6055,6 +6111,16 @@
 			(type default)
 		)
 		(uuid "bef386b2-bc28-4375-8b69-e41bbe975923")
+	)
+	(wire
+		(pts
+			(xy 31.75 40.64) (xy 31.75 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0990912-a285-4b68-881f-bf7011ec6990")
 	)
 	(wire
 		(pts
@@ -6265,6 +6331,16 @@
 			(type default)
 		)
 		(uuid "d66a86c3-46b3-46f5-986f-49828f98d3ac")
+	)
+	(wire
+		(pts
+			(xy 31.75 49.53) (xy 31.75 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbc50e54-df6d-4d7f-ae80-c4fcc65293f9")
 	)
 	(wire
 		(pts
@@ -6603,6 +6679,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 31.75 40.64 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "200208f7-b415-48af-b495-4e07554713c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 31.75 34.0867 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7027,6 +7127,30 @@
 		(uuid "aca9d4c5-9e77-4fc0-9165-89c300c8acac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 280.2684 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 41.91 40.64 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3948265-7b3f-45de-8e19-390f861a53d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 41.91 34.1472 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9366,89 +9490,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 138.43 44.45 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44f6f7ce-66b5-46e5-910d-9adac8130eaf")
-		(property "Reference" "C42"
-			(at 134.62 43.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 134.62 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 139.3952 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 138.43 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "86506902-2bcf-4870-b2d3-da0297b7877f")
-		)
-		(pin "1"
-			(uuid "987c7f72-9ed5-4113-a1cb-8c9452e5b438")
-		)
-		(instances
-			(project "STMImplant"
-				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "New_Library:STM32U385KGU6")
 		(at 165.1 81.28 0)
 		(unit 1)
@@ -9615,6 +9656,85 @@
 			(project "STMImplant"
 				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 41.91 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5dcb9a98-05bc-4f59-b581-42580c8b0d4e")
+		(property "Reference" "R14"
+			(at 45.72 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 45.974 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 40.132 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 41.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41889e7b-2844-4b09-9bc5-dc0f37db9375")
+		)
+		(pin "1"
+			(uuid "29efcfa5-1bfe-43ab-a1b6-1a1ffd970190")
+		)
+		(instances
+			(project "STMImplant"
+				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9932,89 +10052,6 @@
 			(project "STMImplant"
 				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
 					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 149.86 44.45 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73b47e01-807f-4f6b-ac99-595da6ba8438")
-		(property "Reference" "C41"
-			(at 146.05 43.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 146.05 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 150.8252 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 149.86 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d6d0b96a-44fe-4db7-9df8-54fb8f178c08")
-		)
-		(pin "1"
-			(uuid "09178c58-c975-40aa-b65b-5b349f171aa9")
-		)
-		(instances
-			(project "STMImplant"
-				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
-					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -11777,6 +11814,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 31.75 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2a0c474-1e03-4eda-bc71-1468c44b33bb")
+		(property "Reference" "R13"
+			(at 35.56 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 35.814 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 29.972 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 31.75 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b3a348cf-0b99-47c2-9e34-b88cb4160fe6")
+		)
+		(pin "1"
+			(uuid "34fde841-f34f-4010-9393-b28de9fadbf1")
+		)
+		(instances
+			(project "STMImplant"
+				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V8")
 		(at 160.02 33.02 0)
 		(mirror y)
@@ -11850,6 +11966,85 @@
 			(project "STMImplant"
 				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V8")
+		(at 36.83 52.07 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c473de8c-ba7f-497d-8a05-c0a55767bd46")
+		(property "Reference" "#PWR060"
+			(at 36.83 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 36.83 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V8\""
+			(at 36.83 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bfac18ee-8d73-4b53-82a6-6a80a35e3769")
+		)
+		(instances
+			(project "STMImplant"
+				(path "/31ca0e17-f189-4dbf-a65a-638a05bdf6ec"
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
